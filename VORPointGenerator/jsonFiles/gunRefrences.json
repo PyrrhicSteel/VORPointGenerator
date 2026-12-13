@@ -583,14 +583,14 @@
       "originCountry": "JP"
     },
     {
-      "Id": 58, // TODO: DUPLICATE ENTRY
-      "Name": "12 cm/45 10th Year Type",
-      "Calibre": 120,
-      "MaxRange": 16000,
-      "ArmorPenetration": 108,
-      "FireRate": 8,
+      "Id": 58, 
+      "Name": "203 mm/53 Model 1927",
+      "Calibre": 203,
+      "MaxRange": 31566,
+      "ArmorPenetration": 150,
+      "FireRate": 4,
       "AttackAir": true,
-      "originCountry": "JP"
+      "originCountry": "ITA"
     },
     {
       "Id": 59,
@@ -606,7 +606,7 @@
       "Id": 60,
       "Name": "Type 99-1 Mk. 3 Cannon",
       "Calibre": 20,
-      "MaxRange": 800, //CITATION NEEDED
+      "MaxRange": 4000, //CITATION NEEDED
       "ArmorPenetration": 30,
       "FireRate": 520,
       "AttackAir": true,
@@ -1242,6 +1242,54 @@
       "AttackAir": true,
       "originCountry": "UK"
     },
+    {
+      "Id": 123,
+      "Name": "28 cm/52 SK C/28",
+      "Calibre": 283,
+      "MaxRange": 36475,
+      "ArmorPenetration": 350, //CITATION NEEDED,
+      "FireRate": 3,
+      "AttackAir": false,
+      "originCountry": "GER"
+    },
+    {
+      "Id": 124,
+      "Name": "12-in/50 Mark 8",
+      "Calibre": 305,
+      "MaxRange": 38021,
+      "ArmorPenetration": 542,
+      "FireRate": 3,
+      "AttackAir": false,
+      "originCountry": "USA"
+    },
+    {
+      "Id": 125,
+      "Name": "31 cm/50 Type 0",
+      "Calibre": 310,
+      "MaxRange": 36000,
+      "ArmorPenetration": 540, // CITATION NEEDED
+      "FireRate": 3,
+      "AttackAir": false,
+      "originCountry": "JP"
+    },
+    {
+      "Id": 126,
+      "Name": "100 mm/47 Model 1927",
+      "Calibre": 100,
+      "MaxRange": 15240,
+      "ArmorPenetration": 95, // CITATION NEEDED
+      "FireRate": 5,
+      "AttackAir": true,
+      "originCountry": "ITA"
+    },
+
+
+
+
+
+
+
+
 
     // MODERN WEAPONS
     {

@@ -252,11 +252,13 @@
       "orginCountry": "USA"
     },
     {
+      // old warhead dummied out for pricing reasons
       "id": 19,
       "name": "P-1000 Vulkan \"Sandbox\"",
-      "mslWarheadSize": 1680, //explosive type not specified, assumed 1000 kg PBXN 
+      //"mslWarheadSize": 1680, //explosive type not specified, assumed 1000 kg PBXN 
+      "mslWarheadSize": 840, //explosive type not specified, assumed 500 kg PBXN 
       "mslRange": 550000,
-      "mslSpeed": 1029,
+      "mslSpeed": 935,
       "sarhGuidance": true,
       "arhGuidance": true,
       "orginCountry": "RUS"
@@ -742,6 +744,16 @@
       "Cwis": true,
       "attackAir": true,
       "orginCountry": "FRA"
+    },
+    {
+      "id": 60,
+      "name": "FAB-1500 UMPK",
+      "mslWarheadSize": 1260, //explosive type not specified, assumed 750 kg PBXN
+      "mslRange": 24000, // CITATION NEEDED
+      "mslSpeed": 100,
+      "inertialGuidance": true,
+      "gpsGuidance": true,
+      "orginCountry": "RUS"
     },
   ]
 }

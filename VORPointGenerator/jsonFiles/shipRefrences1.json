@@ -180,7 +180,7 @@
       "specialAbilities": [
         {
           "name": "Sister Sara",
-          "description": "When within 8\" of an allied carrier, both Saratoga and that carrier's aicraft gain +1 ACC and +1 EVA."
+          "description": "If Saratoga is within 6\" of a friendly CV, CVE, CVL, or CVN, then one of that carrier's and one of\nSaratoga's aircraft gain an additional energy at the beginning of the air combat phase."
         }
       ],
       "abilityWeight": 1.1
@@ -367,7 +367,7 @@
       "specialAbilities": [
         {
           "name": "Ching's Legacy",
-          "description": "When rolling damage for attacks from USS Washington, roll and additional damage die and drop \nthe lowest roll. When undamaged, +2 ACC."
+          "description": "When rolling damage for attacks from USS Washington, roll an additional damage die and drop \nthe lowest roll. When undamaged, +2 ACC."
         }
       ],
       "abilityWeight": 1.2
@@ -645,6 +645,65 @@
     },
     // USA HEAVY CRUISERS
     {
+      "name": "USS Alaska (CB-1)",
+      "carrier": false,
+      "speed": 33,
+      "displacement": 29779,
+      "horsepower": 153000,
+      "beltThickness": 158,
+      "length": 246,
+      "aircraftCount": 4,
+      "shipFaction": "UNITED STATES",
+      "hullCode": "CB",
+      "batteries": [
+        {
+          "GunReferenceID": 124,
+          "turretCount": 3,
+          "gunsPerTurret": 3,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+          "mechanicalComputer": true,
+          "radarRangeFinder": true,
+          "radarDirector": true
+          //"RadarBlindFire": true
+        },
+        {
+          "GunReferenceID": 1,
+          "turretCount": 6,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+          "mechanicalComputer": true,
+          // "radarRangeFinder": true,
+          "radarDirector": true,
+          //"RadarBlindFire": true,
+          "airburstFuses": true,
+          "radarFuses": true
+        },
+        {
+          "GunReferenceID": 2,
+          "turretCount": 14,
+          "gunsPerTurret": 4,
+          "localOpticalDirector": true
+        },
+        {
+          "GunReferenceID": 3,
+          "turretCount": 34,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true
+        }
+      ],
+      "specialAbilities": [
+        {
+          "name": "Large Escort",
+          "description": "Friendly Aircraft gain +2 ACC within 18\" of USS Alaska."
+        }
+      ],
+      "abilityWeight": 1.05
+    },
+    {
       "name": "USS Houston (CA-30)",
       "carrier": false,
       "speed": 33,
@@ -918,12 +977,12 @@
       ],
       "specialAbilities": [
         {
-          "name": "La Fayette",
-          "description": "For the sake of fleet building and abilities, Langley's nationality can be considered either \nUS or French."
+          "name": "Chase 'em down!",
+          "description": "Langley's aircraft gain +2 EVA against AA reaction fire from Battleships."
         },
         {
-          "name": "Chase 'em down!",
-          "description": "Aircraft gain +2 EVA against AA reaction fire from Battleships."
+          "name": "La Fayette",
+          "description": "For the sake of fleet building and abilities, Langley's nationality can be considered either \nUS or French."
         },
       ],
       "abilityWeight": 1.1
@@ -1116,6 +1175,7 @@
       ],
       "abilityWeight": 1.35
     },
+
     {
       "name": "USS Cassin Young (DD-793)",
       "hasSonar": true,
@@ -1178,6 +1238,7 @@
       ],
       "abilityWeight": 1.2
     },
+
     {
       "name": "USS Laffey (DD-724)",
       "hasSonar": true,
@@ -1299,6 +1360,74 @@
       ],
       "abilityWeight": 1.2
     },
+
+    {
+      "name": "USS Fletcher (DD-445)",
+      "hasSonar": true,
+      "carrier": false,
+      "speed": 33,
+      "displacement": 2050,
+      "horsepower": 60000,
+      "beltThickness": 20,
+      "length": 112,
+      "depthChargeLauncherNumber": 2,
+      "aircraftCount": 0,
+      "shipFaction": "UNITED STATES",
+      "hullCode": "DD",
+      "cameo": "ussFletcher.jpg",
+      "artist": "ナガサワ　トウゴ",
+      "artLink": "pixiv.net/en/artworks/86675987",
+      "batteries": [
+        {
+          "GunReferenceID": 1,
+          "turretCount": 5,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+          "mechanicalComputer": true,
+          // "radarRangeFinder": true,
+          "radarDirector": true,
+          //"RadarBlindFire": true,
+          "airburstFuses": true,
+          "radarFuses": true
+        },
+        {
+          "GunReferenceID": 2,
+          "turretCount": 1,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true
+        },
+        {
+          "GunReferenceID": 3,
+          "turretCount": 6,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true
+        }
+      ],
+      "torpedoes": [
+        {
+          "TorpReferenceID": 4,
+          "turretCount": 2,
+          "torpsPerTurret": 5,
+          "torpReloads": 0
+        }
+      ],
+      "specialAbilities": [
+        {
+          "name": "Smoke"
+        },
+        {
+          "name": "Lucky 13",
+          "description": "Friendly DDs within 12\" of Fletcher gain +2 ARM. Fletcher gains +1 EVA for each friendly DD within \n12\" of Fletcher."
+        }
+      ],
+      "abilityWeight": 1.2
+    },
+
+
 
     {
       "name": "USS Samuel B Roberts (DE-473)",
@@ -2888,8 +3017,8 @@
       ],
       "specialAbilities": [
         {
-          "name": "What it means to be a battleship",
-          "description": "For every hostile BB or BBV can attack JS Musashi, gain +1 ACC and +1 ARM."
+          "name": "What it Means to be a Battleship!",
+          "description": "For every hostile BB or BBV that can attack JS Musashi, gain +1 ACC and +1 ARM."
         }
       ],
       "abilityWeight": 1.2
@@ -3235,6 +3364,112 @@
       "abilityWeight": 1.2
     },
 
+    {
+      "name": "JS Mogami",
+      "carrier": false,
+      "speed": 37,
+      "displacement": 10980, // stat of 8500 tons empty weight is doctored data for treaties
+      "horsepower": 152000,
+      "beltThickness": 87,
+      "length": 201,
+      "aircraftCount": 3,
+      "shipFaction": "JAPAN",
+      "hullCode": "CA",
+      "cameo": "jsMogami.jpg",
+      "artist": "ゾンビモグラ",
+      "artLink": "pixiv.net/en/artworks/112184603",
+      "batteries": [
+        {
+          "GunReferenceID": 104,
+          "turretCount": 5,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true
+        },
+        {
+          "GunReferenceID": 8,
+          "turretCount": 4,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+          "airburstFuses": true
+        },
+        {
+          "GunReferenceID": 12,
+          "turretCount": 4,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true
+        }
+      ],
+      "torpedoes": [
+        {
+          "TorpReferenceID": 8,
+          "turretCount": 4,
+          "torpsPerTurret": 3,
+          "torpReloads": 0
+        }
+      ],
+      "specialAbilities": [
+        {
+          "name": "Sword of CruDiv 7",
+          "description": "Mogami's torpedos gain +1 POW if launched more than 10\" away from Mogami. If Mogami has \nno torpedos loaded, damage control results remove one additional hazard marker."
+        }
+      ],
+      "abilityWeight": 1.2
+    },
+
+    {
+      "name": "JS Ashigara",
+      "carrier": false,
+      "speed": 33,
+      "displacement": 14743,
+      "horsepower": 130000,
+      "beltThickness": 68,
+      "length": 204,
+      "aircraftCount": 2,
+      "shipFaction": "JAPAN",
+      "hullCode": "CA",
+      "cameo": "jsAshigara.jpg",
+      "artist": "Moor",
+      "artLink": "pixiv.net/en/artworks/87015684",
+      "batteries": [
+        {
+          "GunReferenceID": 104,
+          "turretCount": 5,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true
+        },
+        {
+          "GunReferenceID": 57,
+          "turretCount": 6,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+          "airburstFuses": true
+        }
+      ],
+      "torpedoes": [
+        {
+          "TorpReferenceID": 8,
+          "turretCount": 4,
+          "torpsPerTurret": 3,
+          "torpReloads": 0
+        }
+      ],
+      "specialAbilities": [
+        {
+          "name": "Hungary Wolf",
+          "description": "If more than 6 enemy vessels are within 16\" of Ashigara, gain +3 ACC."
+        }
+      ],
+      "abilityWeight": 1.2
+    },
+
     // JAPAN LIGHT CRUISERS
     {
       "name": "JS Kiso",
@@ -3443,7 +3678,7 @@
       "specialAbilities": [
         {
           "name": "Destroyer Leader",
-          "description": "All Allied DD's within 8\" gain +1 EVA and +1 ACC."
+          "description": "All Allied DDs and DEs within 8\" gain +1 EVA and +1 ACC."
         }
       ],
       "abilityWeight": 1.2
@@ -3498,7 +3733,7 @@
       "specialAbilities": [
         {
           "name": "Deadly Serenity",
-          "description": "In Ramming attacks, Tatsua gains +5 ARM and +5 POW."
+          "description": "If she initiates a ramming attack, Tatsuta does not recieve a return attack. Tatsuta gains +5 POW in \nramming attacks"
         }
       ],
       "abilityWeight": 1.1
@@ -4767,13 +5002,199 @@
       ],
       "specialAbilities": [
         {
-          "name": "Just Contempt",
-          "description": "Gain +2 ACC when attacking enemies greater then 14\" away from Warspite."
+          "name": "Belli Dura Despicio",
+          "description": "Gain +2 ACC when attacking enemies greater then 14\" away from Warspite.\nGain +1 ACC against BBs and BBVs."
         }
       ],
       "abilityWeight": 1.2
     },
+    {
+      "name": "HMS Prince of Whales",
+      "carrier": false,
+      "speed": 28,
+      "displacement": 40000,
+      "horsepower": 110000,
+      "beltThickness": 258,
+      "length": 227,
+      "aircraftCount": 4,
+      "shipFaction": "UNITED KINGDOM",
+      "hullCode": "BB",
+      "cameo": "hmsPrinceOfWhales.jpg",
+      "artist": "タニック",
+      "artLink": "www.pixiv.net/en/artworks/66731453",
+      "batteries": [
+        {
+          "GunReferenceID": 37,
+          "turretCount": 2,
+          "gunsPerTurret": 4,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "radarDirector": true,
+          "rangefinder": true
+          //"RadarBlindFire": true
+        },
+        {
+          "GunReferenceID": 37,
+          "turretCount": 1,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "radarDirector": true,
+          "rangefinder": true
+          //"RadarBlindFire": true
+        },
+        {
+          "GunReferenceID": 38,
+          "turretCount": 8,
+          "gunsPerTurret": 2,
+          "opticalDirector": true,
+          "radarDirector": true,
+          "rangefinder": true,
+          //"RadarBlindFire": true,
+          "airburstFuses": true,
+          "radarFuses": true // Prince of Whales didn't live long enough to get VT shells, but in an abyssal war it makes sense she would get some
+        },
+        {
+          "GunReferenceID": 12,
+          "turretCount": 4,
+          "gunsPerTurret": 8,
+          "opticalDirector": true,
+          "localOpticalDirector": true
+        },
+        {
+          "GunReferenceID": 2,
+          "turretCount": 1,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true
+        }
+      ],
+      "specialAbilities": [
+        {
+          "name": "Just Contempt",
+          "description": "When rolling damage from hits from surface ships, you may reroll a damage die once each attack."
+        }
+      ],
+      "abilityWeight": 1.2
+    },
+
     // UK HEAVY CRUISERS
+    {
+      "name": "HMS Exeter",
+      "carrier": false,
+      "speed": 32,
+      "displacement": 8390,
+      "horsepower": 80000,
+      "beltThickness": 77,
+      "length": 175,
+      "aircraftCount": 2,
+      "shipFaction": "UNITED KINGDOM",
+      "hullCode": "CA",
+      "batteries": [
+        {
+          "GunReferenceID": 109,
+          "turretCount": 3,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+          "mechanicalComputer": true
+        },
+        {
+          "GunReferenceID": 121,
+          "turretCount": 4,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+          "airburstFuses": true
+        },
+        {
+          "GunReferenceID": 12,
+          "turretCount": 2,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true
+        }
+      ],
+      "torpedoes": [
+        {
+          "TorpReferenceID": 7,
+          "turretCount": 2,
+          "torpsPerTurret": 3,
+          "torpReloads": 0
+        }
+      ],
+      "specialAbilities": [
+        {
+          "name": "Honorable Stand",
+          "description": "Gain +1 ACC for every missing INT. Friendly ships within 5\" of Exeter gain +1 ARM for each INT \nExeter has lost."
+        }
+      ],
+      "abilityWeight": 1.2
+    },
+
+    {
+      "name": "HMS London",
+      "carrier": false,
+      "speed": 32,
+      "displacement": 9750,
+      "horsepower": 80000,
+      "beltThickness": 80,
+      "length": 175,
+      "aircraftCount": 2, // Actually 1, but upped to two for the sake of the algorithm
+      "shipFaction": "UNITED KINGDOM",
+      "hullCode": "CA",
+      "cameo": "hmsLondon.jpg",
+      "artist": "勝川",
+      "artLink": "pixiv.net/en/artworks/68951914",
+      "batteries": [
+        {
+          "GunReferenceID": 109,
+          "turretCount": 4,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+          "mechanicalComputer": true
+        },
+        {
+          "GunReferenceID": 121,
+          "turretCount": 4,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "radarDirector": true,
+          "rangefinder": true,
+          "airburstFuses": true
+        },
+        {
+          "GunReferenceID": 12,
+          "turretCount": 4,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true
+        },
+        {
+          "GunReferenceID": 71,
+          "turretCount": 8,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true
+        }
+      ],
+      "torpedoes": [
+        {
+          "TorpReferenceID": 7,
+          "turretCount": 2,
+          "torpsPerTurret": 4,
+          "torpReloads": 0
+        }
+      ],
+      "specialAbilities": [
+        {
+          "name": "River Warrior",
+          "description": "Gain +2 ARM and +1 ACC if within 5\" of a coastline."
+        }
+      ],
+      "abilityWeight": 1.2
+    },
     // UK LIGHT CRUISERS
     {
       "name": "HMS Sheffield",
@@ -4847,6 +5268,9 @@
       "aircraftCount": 2,
       "shipFaction": "UNITED KINGDOM",
       "hullCode": "CL",
+      "cameo": "hmsBelfast.jpg",
+      "artist": "ひいらぎ",
+      "artLink": "pixiv.net/en/artworks/80746896",
       "batteries": [
         {
           "GunReferenceID": 81,
@@ -6461,6 +6885,113 @@
       "abilityWeight": 1.1
     },
     // ITALY HEAVY CRUISERS
+    {
+      "name": "Zara",
+      "carrier": false,
+      "speed": 33,
+      "displacement": 11680,
+      "horsepower": 95000,
+      "beltThickness": 134,
+      "length": 182,
+      "aircraftCount": 2,
+      "shipFaction": "ITALY",
+      "hullCode": "CA",
+      "cameo": "zara.jpg",
+      "artist": "Moor",
+      "artLink": "pixiv.net/en/artworks/81496575",
+      "batteries": [
+        {
+          "GunReferenceID": 58,
+          "turretCount": 4,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true
+        },
+        {
+          "GunReferenceID": 126,
+          "turretCount": 8,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+          "airburstFuses": true
+        },
+        {
+          "GunReferenceID": 12,
+          "turretCount": 6,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true
+        },
+        {
+          "GunReferenceID": 74,
+          "turretCount": 8,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true
+        },
+      ],
+      "specialAbilities": [
+        {
+          "name": "Protective Sister",
+          "description": "Gain +1 ACC for every damaged ship in your fleet."
+        }
+      ],
+      "abilityWeight": 1.1
+    },
+    {
+      "name": "Pola",
+      "carrier": false,
+      "speed": 33,
+      "displacement": 11680,
+      "horsepower": 95000,
+      "beltThickness": 134,
+      "length": 182,
+      "aircraftCount": 2,
+      "shipFaction": "ITALY",
+      "hullCode": "CA",
+      "cameo": "pola.png",
+      "artist": "ruohire",
+      "artLink": "pixiv.net/en/artworks/95834567",
+      "batteries": [
+        {
+          "GunReferenceID": 58,
+          "turretCount": 4,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true
+        },
+        {
+          "GunReferenceID": 126,
+          "turretCount": 8,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+          "airburstFuses": true
+        },
+        {
+          "GunReferenceID": 12,
+          "turretCount": 6,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true
+        },
+        {
+          "GunReferenceID": 74,
+          "turretCount": 8,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true
+        },
+      ],
+      "specialAbilities": [
+        {
+          "name": "Nothing to do but drink...",
+          "description": "When Pola rolls for damamge control, you may choose to reroll the damage control die in \nexchange for placing one 'Drink~' marker on Pola's card. Pola takes -1 ACC for every 'Drink~' marker \non her card. Pola cannot add reroll her damage control die more than twice a round."
+        }
+      ],
+      "abilityWeight": 1.1
+    },
+
     // ITALY LIGHT CRUISERS
     {
       "name": "Duca degli Abruzzi",
@@ -7060,6 +7591,66 @@
         }
       ],
       "abilityWeight": 1.15
+    },
+    {
+      "name": "Minsk",
+      "hasSonar": true,
+      "carrier": false,
+      "speed": 40,
+      "displacement": 2350,
+      "horsepower": 66000,
+      "beltThickness": 20,
+      "length": 128,
+      "depthChargeLauncherNumber": 2,
+      "aircraftCount": 0,
+      "shipFaction": "RUSSIA",
+      "hullCode": "DD",
+      "cameo": "minsk.png",
+      "artist": "GHIZ",
+      "artLink": "pixiv.net/en/artworks/84282483",
+      "batteries": [
+        {
+          "GunReferenceID": 62,
+          "turretCount": 5,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true
+        },
+        {
+          "GunReferenceID": 45,
+          "turretCount": 2,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+          "airburstFuses": true
+        },
+        {
+          "GunReferenceID": 114,
+          "turretCount": 6,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true
+        }
+      ],
+      "torpedoes": [
+        {
+          "TorpReferenceID": 11,
+          "turretCount": 2,
+          "torpsPerTurret": 4,
+          "torpReloads": 0
+        }
+      ],
+      "specialAbilities": [
+        {
+          "name": "Smoke"
+        },
+        {
+          "name": "Unbreakable",
+          "description": "If Minsk ends the damage control phase with less than 1 health, roll a d20. If you roll a 15 or higher, \nMinsk gains +4 int. If Minsk's INT is still less than 1, she sinks as normal."
+        }
+      ],
+      "abilityWeight": 1.1
     },
     // RUSSIAN MODERN WARSHIPS
     {
@@ -7694,6 +8285,83 @@
         }
       ],
       "abilityWeight": 1.3
+    },
+    {
+      "name": "Gremyashchiy (337)",
+      "hasSonar": true,
+      "carrier": false,
+      "speed": 27,
+      "displacement": 2500,
+      "horsepower": 23664,
+      "beltThickness": 10,
+      "length": 106,
+      "depthChargeLauncherNumber": 0,
+      "aircraftCount": 2, // Actually 1, an additional aircraft added so the DDG can carry helicopters
+      "shipFaction": "RUSSIA",
+      "hullCode": "FS",
+      "steelHull": true,
+      "batteries": [
+        {
+          "GunReferenceID": 10027,
+          "turretCount": 1,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+          "airburstFuses": true,
+          "radarBlindFire": true,
+          "radarFuses": true,
+          "digitalComputer": true
+        },
+        {
+          "GunReferenceID": 10016,
+          "turretCount": 2,
+          "gunsPerTurret": 1,
+          "rangefinder": true,
+          "localOpticalDirector": true,
+          "radarBlindFire": true,
+          "digitalComputer": true,
+          "CWISTracking": true
+        },
+        {
+          "GunReferenceID": 10020,
+          "turretCount": 2,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true
+        }
+      ],
+      "torpedoes": [
+        {
+          "TorpReferenceID": 10010,
+          "turretCount": 2,
+          "torpsPerTurret": 4,
+          "torpReloads": 0
+        }
+      ],
+      "missiles": [
+        {
+          "MissileReferenceID": 28,
+          "turretCount": 1,
+          "MissileCount": 8,
+          "LaunchMethod": "VLS"
+        },
+        {
+          "MissileReferenceID": 27,
+          "turretCount": 2,
+          "MissileCount": 16,
+          "LaunchMethod": "VLS"
+        }
+      ],
+      "specialAbilities": [
+        {
+          "name": "Countermeasures 2"
+        },
+        {
+          "name": "Petropavlovsk Thunderer",
+          "description": "CLs, CAs, CVs and BBs within 8\" of Gremyashchiy gain +2 ARM and +1 POW."
+        }
+      ],
+      "abilityWeight": 1.2
     },
     //TODO: MINOR/MODERN NATIONS
 

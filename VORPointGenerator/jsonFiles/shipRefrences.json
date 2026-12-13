@@ -69,7 +69,7 @@
     // ABYSSALS
     // ABYSSAL AIRCRAFT CARRIERS
     {
-      "name": "Wo-Class Aircraft Carrier (Essex)",
+      "name": "Wo-Class Aircraft Carrier (Essex-Class)",
       "carrier": true,
       "speed": 33,
       "displacement": 27100,
@@ -129,7 +129,7 @@
     },
 
     {
-      "name": "Wo-Class Aircraft Carrier (Lexington)",
+      "name": "Wo-Class Aircraft Carrier (Lexington-Class)",
       "carrier": true,
       "speed": 34,
       "displacement": 36000,
@@ -171,7 +171,7 @@
     },
 
     {
-      "name": "Wo-Class Aircraft Carrier (Yorktown)",
+      "name": "Wo-Class Aircraft Carrier (Yorktown-Class)",
       "carrier": true,
       "speed": 33,
       "displacement": 19800,
@@ -217,7 +217,7 @@
     },
 
     {
-      "name": "Wo-Class Aircraft Carrier (Midway)",
+      "name": "Wo-Class Aircraft Carrier (Midway-Class)",
       "carrier": true,
       "speed": 33,
       "displacement": 45000,
@@ -268,7 +268,7 @@
     },
 
     {
-      "name": "Wo-Class Aircraft Carrier (Shokaku)",
+      "name": "Wo-Class Aircraft Carrier (Shokaku-Class)",
       "carrier": true,
       "speed": 35,
       "displacement": 25675,
@@ -301,7 +301,7 @@
     },
 
     {
-      "name": "Wo-Class Aircraft Carrier (Hiyou)",
+      "name": "Wo-Class Aircraft Carrier (Hiyou-Class)",
       "carrier": true,
       "speed": 26,
       "displacement": 24150,
@@ -335,7 +335,7 @@
     },
 
     {
-      "name": "Wo-Class Aircraft Carrier (Unryu)",
+      "name": "Wo-Class Aircraft Carrier (Unryu-Class)",
       "hasSonar": true,
       "carrier": true,
       "speed": 32,
@@ -371,7 +371,7 @@
     },
 
     {
-      "name": "Wo-Class Aircraft Carrier (Courageous)",
+      "name": "Wo-Class Aircraft Carrier (Courageous-Class)",
       "carrier": true,
       "speed": 30,
       "displacement": 24210,
@@ -400,7 +400,7 @@
     },
 
     {
-      "name": "Wo-Class Aircraft Carrier (Illustrious)",
+      "name": "Wo-Class Aircraft Carrier (Illustrious-Class)",
       "carrier": true,
       "speed": 31,
       "displacement": 23000,
@@ -442,7 +442,7 @@
     },
 
     {
-      "name": "Wo-Class Aircraft Carrier (Implacable)",
+      "name": "Wo-Class Aircraft Carrier (Implacable-Class)",
       "carrier": true,
       "speed": 33,
       "displacement": 23460,
@@ -493,7 +493,7 @@
     },
 
     {
-      "name": "Wo-Class Aircraft Carrier (Bearn)",
+      "name": "Wo-Class Aircraft Carrier (Bearn-Class)",
       "carrier": true,
       "speed": 33,
       "displacement": 22146,
@@ -543,7 +543,7 @@
     },
 
     {
-      "name": "Wo-Class Aircraft Carrier (Graf Zeppelin)",
+      "name": "Wo-Class Aircraft Carrier (Graf Zeppelin-Class)",
       "carrier": true,
       "speed": 34,
       "displacement": 19000,
@@ -592,7 +592,7 @@
     },
 
     {
-      "name": "Wo-Class Aircraft Carrier (Aquila)",
+      "name": "Wo-Class Aircraft Carrier (Aquila-Class)",
       "carrier": true,
       "speed": 30,
       "displacement": 23500,
@@ -639,7 +639,7 @@
     },
 
     {
-      "name": "Wo-Class Aircraft Carrier (Akagi)",
+      "name": "Wo-Class Aircraft Carrier (Akagi-Class)",
       "carrier": true,
       "speed": 32,
       "displacement": 36500,
@@ -680,7 +680,7 @@
 
     // ABYSSAL BATTLESHIPS
     {
-      "name": "Ta-Class Fast Battleship (Kongo)",
+      "name": "Ta-Class Fast Battleship (Kongo-Class)",
       "carrier": false,
       "speed": 30,
       "displacement": 32156,
@@ -726,7 +726,7 @@
       ]
     },
     {
-      "name": "Ta-Class Fast Battleship (Bismarck)",
+      "name": "Ta-Class Fast Battleship (Bismarck-Class)",
       "carrier": false,
       "speed": 30,
       "displacement": 41700,
@@ -788,7 +788,7 @@
       ]
     },
     {
-      "name": "Ta-Class Fast Battleship (Dunkerque)",
+      "name": "Ta-Class Fast Battleship (Dunkerque-Class)",
       "carrier": false,
       "speed": 30,
       "displacement": 26500,
@@ -845,7 +845,7 @@
       ]
     },
     {
-      "name": "Ta-Class Fast Battleship (Iowa)",
+      "name": "Ta-Class Fast Battleship (Iowa-Class)",
       "carrier": false,
       "speed": 36,
       "displacement": 48880,
@@ -900,7 +900,7 @@
       ]
     },
     {
-      "name": "Ta-Class Fast Battleship (King George V)",
+      "name": "Ta-Class Fast Battleship (King George V-Class)",
       "carrier": false,
       "speed": 28,
       "displacement": 40000,
@@ -966,7 +966,7 @@
       ]
     },
     {
-      "name": "Ta-Class Fast Battleship (Richelieu)",
+      "name": "Ta-Class Fast Battleship (Richelieu-Class)",
       "carrier": false,
       "speed": 28,
       "displacement": 37850,
@@ -1022,7 +1022,7 @@
       ]
     },
     {
-      "name": "Ta-Class Fast Battleship (South Dakota)",
+      "name": "Ta-Class Fast Battleship (South Dakota-Class)",
       "carrier": false,
       "speed": 28,
       "displacement": 35980,
@@ -1079,7 +1079,7 @@
 
     // Ru-class battleships
     {
-      "name": "Ru-Class Battleship (Andrea Doria)",
+      "name": "Ru-Class Battleship (Andrea Doria-Class)",
       "carrier": false,
       "speed": 21,
       "displacement": 28882,
@@ -1141,7 +1141,7 @@
     },
 
     {
-      "name": "Ru-Class Battleship (Bayern)",
+      "name": "Ru-Class Battleship (Bayern-Class)",
       "carrier": false,
       "speed": 21,
       "displacement": 28080,
@@ -1190,7 +1190,7 @@
     },
 
     {
-      "name": "Ru-Class Battleship (Bretagne)",
+      "name": "Ru-Class Battleship (Bretagne-Class)",
       "carrier": false,
       "speed": 21,
       "displacement": 23936,
@@ -1240,7 +1240,7 @@
     // TODO: Ru-class Conte di Cavour
     // TODO: Ru-class Espana
     {
-      "name": "Ru-Class Battleship (Gangut)",
+      "name": "Ru-Class Battleship (Gangut-Class)",
       "carrier": false,
       "speed": 24,
       "displacement": 24400,
@@ -1700,7 +1700,63 @@
     // TODO: Ri-class Suffren
     // TODO: Ri-class Duquesne
     // TODO: Ri-class Hawkins
-    // TODO: Ri-class County
+    {
+      "name": "Ri-Class Heavy Cruiser (County)",
+      "carrier": false,
+      "speed": 32,
+      "displacement": 9750,
+      "horsepower": 80000,
+      "beltThickness": 80,
+      "length": 175,
+      "aircraftCount": 2, // Actually 1, but upped to two for the sake of the algorithm
+      "shipFaction": "ABYSSAL",
+      "hullCode": "CA",
+      "cameo": "ri.jpg",
+      "artist": "k-suwabe",
+      "artLink": "seiga.nicovideo.jp/seiga/im3548919",
+      "batteries": [
+        {
+          "GunReferenceID": 109,
+          "turretCount": 4,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+          "mechanicalComputer": true
+        },
+        {
+          "GunReferenceID": 121,
+          "turretCount": 4,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "radarDirector": true,
+          "rangefinder": true,
+          "airburstFuses": true
+        },
+        {
+          "GunReferenceID": 12,
+          "turretCount": 4,
+          "gunsPerTurret": 8,
+          "localOpticalDirector": true
+        },
+        {
+          "GunReferenceID": 71,
+          "turretCount": 8,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true
+        }
+      ],
+      "torpedoes": [
+        {
+          "TorpReferenceID": 7,
+          "turretCount": 2,
+          "torpsPerTurret": 4,
+          "torpReloads": 0
+        }
+      ]
+    },
+
     // TODO: Ri-class Veinticinco de Mayo
     // TODO: Ri-class San Giorgio
     // TODO: Ri-class Trento
@@ -1860,7 +1916,6 @@
       ]
     },
     // TODO: Ne-class Myoko
-    // TODO: Ne-class Deutschland
     {
       "name": "Ne-Class Heavy Cruiser (Admiral Hipper)",
       "carrier": false,
@@ -1918,10 +1973,54 @@
         }
       ]
     },
-    // TODO: Ne-class Zara
+    {
+      "name": "Ne-class Heavy Cruiser (Zara)",
+      "carrier": false,
+      "speed": 33,
+      "displacement": 11680,
+      "horsepower": 95000,
+      "beltThickness": 134,
+      "length": 182,
+      "aircraftCount": 2,
+      "shipFaction": "ABYSSAL",
+      "hullCode": "CA",
+      "cameo": "ne.jpg",
+      "artist": "POKImari ",
+      "artLink": "twitter.com/POKImari02",
+      "batteries": [
+        {
+          "GunReferenceID": 58,
+          "turretCount": 4,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true
+        },
+        {
+          "GunReferenceID": 126,
+          "turretCount": 8,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+          "airburstFuses": true
+        },
+        {
+          "GunReferenceID": 12,
+          "turretCount": 6,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true
+        },
+        {
+          "GunReferenceID": 74,
+          "turretCount": 8,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true
+        },
+      ],
+    },
     // TODO: Ne-class Baltimore
     // TODO: Ne-class Commandant Teste
-
     // TODO: Ne-class Commandant Tone
     {
       "name": "Ne-Class Heavy Cruiser (Tone)",
@@ -2006,8 +2105,154 @@
         }
       ]
     },
-
-
+    {
+      "name": "Wi-Class Heavy Cruiser (Deutschland)",
+      "carrier": false,
+      "speed": 26,
+      "displacement": 10800,
+      "horsepower": 53260,
+      "beltThickness": 86,
+      "length": 186,
+      "aircraftCount": 1,
+      "shipFaction": "ABYSSAL",
+      "hullCode": "CA",
+      //"cameo": "ne.jpg",
+      //"artist": "POKImari ",
+      //"artLink": "twitter.com/POKImari02",
+      "batteries": [
+        {
+          "GunReferenceID": 123,
+          "turretCount": 2,
+          "gunsPerTurret": 3,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+          "mechanicalComputer": true,
+          "radarRangeFinder": true
+        },
+        {
+          "GunReferenceID": 16,
+          "turretCount": 8,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+        },
+        {
+          "GunReferenceID": 78,
+          "turretCount": 3,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+          "airburstFuses": true
+        }
+      ],
+      "torpedoes": [
+        {
+          "TorpReferenceID": 5,
+          "turretCount": 2,
+          "torpsPerTurret": 4,
+          "torpReloads": 0
+        }
+      ]
+    },
+    {
+      "name": "Wi-Class Heavy Cruiser (Alaska)",
+      "carrier": false,
+      "speed": 33,
+      "displacement": 29779,
+      "horsepower": 153000,
+      "beltThickness": 158,
+      "length": 246,
+      "aircraftCount": 4,
+      "shipFaction": "ABYSSAL",
+      "hullCode": "CB",
+      "batteries": [
+        {
+          "GunReferenceID": 124,
+          "turretCount": 3,
+          "gunsPerTurret": 3,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+          "mechanicalComputer": true,
+          "radarRangeFinder": true,
+          "radarDirector": true
+          //"RadarBlindFire": true
+        },
+        {
+          "GunReferenceID": 1,
+          "turretCount": 6,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+          "mechanicalComputer": true,
+          // "radarRangeFinder": true,
+          "radarDirector": true,
+          //"RadarBlindFire": true,
+          "airburstFuses": true,
+          "radarFuses": true
+        },
+        {
+          "GunReferenceID": 2,
+          "turretCount": 14,
+          "gunsPerTurret": 4,
+          "localOpticalDirector": true
+        },
+        {
+          "GunReferenceID": 3,
+          "turretCount": 34,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true
+        }
+      ]
+    },
+    {
+      "name": "Wi-Class Heavy Cruiser (B-65)",
+      "carrier": false,
+      "speed": 33,
+      "displacement": 29711,
+      "horsepower": 150000,
+      "beltThickness": 179,
+      "length": 246,
+      "aircraftCount": 0,
+      "shipFaction": "ABYSSAL",
+      "hullCode": "CB",
+      "batteries": [
+        {
+          "GunReferenceID": 125,
+          "turretCount": 3,
+          "gunsPerTurret": 3,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+        },
+        {
+          "GunReferenceID": 54,
+          "turretCount": 5,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+          "airburstFuses": true
+        },
+        {
+          "GunReferenceID": 9,
+          "turretCount": 6,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true
+        },
+        {
+          "GunReferenceID": 30,
+          "turretCount": 2,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true
+        }
+      ],
+      "abilityWeight": 1.1 // Fake tax
+    },
 
     // ABYSSAL LIGHT CRUISERS
 
@@ -4170,11 +4415,6 @@
     },
     // TODO: Ru-class A-150 (jpn)
     // TODO: Ru-class Sovetsky Soyuz (ussr)
-
-
-
-
-
     
   ]
 }

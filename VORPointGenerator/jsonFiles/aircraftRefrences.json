@@ -479,7 +479,7 @@
       "type": "Carrier Fighter",
       "numPlanes": 12,
       "speed": 208,
-      "thrust": 1850,
+      "thrust": 2130,
       "weight": 3645,
       "rateOfClimb": 13,
       "ServiceCeiling": 12000,
@@ -3344,7 +3344,7 @@
     },
 
     {
-      "name": "Tupolev Tu-95MSM 'Bear'",
+      "name": "Tupolev Tu-95MSM 'Bear' (Kh-55)",
       "countryOfOrigin": "RUS",
       "type": "Land-Based Bomber",
       "numPlanes": 2,
@@ -3366,6 +3366,42 @@
           "missileReferenceID": 32,
           "turretCount": 2,
           "MissileCount": 28,
+          "LaunchMethod": "BOMBBAY"
+        }
+      ],
+      "specialAbilities": [
+        {
+          "name": "Countermeasures 2"
+        },
+        {
+          "name": "Radar 30"
+        }
+      ],
+      "abilityWeight": 0.9
+    },
+    {
+      "name": "Tupolev Tu-95MSM 'Bear' (FAB-1500)",
+      "countryOfOrigin": "RUS",
+      "type": "Land-Based Bomber",
+      "numPlanes": 2,
+      "speed": 257,
+      "thrust": 60000,
+      "weight": 90000,
+      "rateOfClimb": 10,
+      "ServiceCeiling": 13716,
+      "steelHull": true,
+      "GunReferences": [
+        {
+          "GunReferenceID": 10022,
+          "turretCount": 1,
+          "gunsPerTurret": 2
+        }
+      ],
+      "missiles": [
+        {
+          "missileReferenceID": 60,
+          "turretCount": 2,
+          "MissileCount": 12,
           "LaunchMethod": "BOMBBAY"
         }
       ],
@@ -3636,9 +3672,9 @@
     // MINOR NATIONS
     // CANADA
     {
-      "name": "CF-188 Hornet", // (Role: Anti-ship aircraft)
+      "name": "CF-188 Hornet (JSOW)", // (Role: Anti-ship aircraft)
       "countryOfOrigin": "CAN",
-      "type": "Multirole Carrier Jet Fighter",
+      "type": "Multirole Land-based Jet Fighter",
       "numPlanes": 4,
       "speed": 530,
       "thrust": 11395, // weight (10455 kg) * thrust-to-weight ratio (1.09)  
@@ -3679,7 +3715,53 @@
           "name": "Radar 30"
         }
       ],
-      "abilityWeight": 1.1
+      "abilityWeight": 0.9
+    },
+    {
+      "name": "CF-188 Hornet (AAMRAM)", // (Role: Rocket Truck)
+      "countryOfOrigin": "CAN",
+      "type": "Multirole Land-based Jet Fighter",
+      "numPlanes": 4,
+      "speed": 530,
+      "thrust": 11395, // weight (10455 kg) * thrust-to-weight ratio (1.09)  
+      "weight": 10455,
+      "rateOfClimb": 250,
+      "ServiceCeiling": 15000,
+      "cameo": "cf-188.jpg",
+      "artist": "Bartol Rendulić",
+      "artLink": "bartoleum.artstation.com/projects/KarKo",
+      "steelHull": true,
+      "GunReferences": [
+        {
+          "GunReferenceID": 10001,
+          "turretCount": 0,
+          "gunsPerTurret": 1
+        }
+      ],
+      "missiles": [
+        {
+          "missileReferenceID": 7,
+          "turretCount": 1,
+          "MissileCount": 12,
+          "dataLink": true,
+          "LaunchMethod": "HARDPOINT"
+        },
+        {
+          "missileReferenceID": 6,
+          "turretCount": 1,
+          "MissileCount": 2,
+          "LaunchMethod": "HARDPOINT"
+        }
+      ],
+      "specialAbilities": [
+        {
+          "name": "Countermeasures 2"
+        },
+        {
+          "name": "Radar 30"
+        }
+      ],
+      "abilityWeight": 0.9
     },
 
     {
