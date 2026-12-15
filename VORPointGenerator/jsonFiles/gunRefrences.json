@@ -1282,8 +1282,26 @@
       "AttackAir": true,
       "originCountry": "ITA"
     },
-
-
+    {
+      "Id": 127,
+      "Name": "12 cm/50 Model 1924",
+      "Calibre": 120,
+      "MaxRange": 19500,
+      "ArmorPenetration": 120, // CITATION NEEDED
+      "FireRate": 10,
+      "AttackAir": false,
+      "originCountry": "SWE"
+    },
+    {
+      "Id": 128,
+      "Name": "20 mm Bofors L/70",
+      "Calibre": 20,
+      "MaxRange": 5000,
+      "ArmorPenetration": 8,
+      "FireRate": 360,
+      "AttackAir": true,
+      "originCountry": "SE"
+    },
 
 
 

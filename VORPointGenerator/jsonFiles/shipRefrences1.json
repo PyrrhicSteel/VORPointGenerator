@@ -2722,7 +2722,7 @@
     },
 
 
-    // TODO: JAPAN
+    // JAPAN
     // JAPAN CARRIERS
     {
       "name": "JS Zuikaku",
@@ -4670,7 +4670,7 @@
       "abilityWeight": 1.2
     },
 
-    // TODO: UK
+    // UK
     // UK CARRIERS
     {
       "name": "HMS Ark Royal",
@@ -5799,7 +5799,7 @@
       "abilityWeight": 1.2
     },
 
-    // TODO: GERMANY
+    // GERMANY
     // GERMANY CARRIERS
     {
       "name": "Graf Zeppelin",
@@ -6184,7 +6184,7 @@
       "abilityWeight": 1.3
     },
 
-    // TODO: FRANCE
+    // FRANCE
     // FRANCE CARRIERS
     // FRANCE BATTLESHIPS
     {
@@ -6707,7 +6707,7 @@
       "abilityWeight": 1.1
     },
 
-    // TODO: ITALY
+    // ITALY
     // ITALY CARRIERS
     {
       "name": "Aquila",
@@ -9312,6 +9312,66 @@
         }
       ],
       "abilityWeight": 1.2
+    },
+    {
+      "name": "HSwMS Visby",
+      "carrier": false,
+      "hasSonar": true,
+      "speed": 39,
+      "displacement": 1135,
+      "horsepower": 52000, //CITATION NEEDED
+      "beltThickness": 20, //CITATION NEEDED
+      "length": 98,
+      "aircraftCount": 0,
+      "shipFaction": "SWEDEN",
+      "hullCode": "DD",
+      "cameo": "hswmsVisby.png",
+      "artist": "つけもの",
+      "artLink": "pixiv.net/en/artworks/149241231",
+      "batteries": [
+        {
+          "GunReferenceID": 127,
+          "turretCount": 3,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "radarDirector": true,
+          "rangefinder": true,
+          "airburstFuses": true
+        },
+        {
+          "GunReferenceID": 2,
+          "turretCount": 1,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true
+        },
+        {
+          "GunReferenceID": 2,
+          "turretCount": 2,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true
+        },
+        {
+          "GunReferenceID": 128,
+          "turretCount": 4,
+          "gunsPerTurret": 1
+        },
+      ],
+      "torpedoes": [
+        {
+          "TorpReferenceID": 7, //CITATION NEEDED
+          "turretCount": 2,
+          "torpsPerTurret": 3,
+          "torpReloads": 0
+        }
+      ],
+      "specialAbilities": [
+        {
+          "name": "Memories of the Cold War",
+          "description": "Gain +1 EVA and +1 ACC for evary friendly helicopter within 15\"."
+        }
+      ],
+      "abilityWeight": 1.3
     },
 
     // NORWAY
