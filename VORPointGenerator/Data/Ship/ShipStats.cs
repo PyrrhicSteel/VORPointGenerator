@@ -208,6 +208,7 @@ namespace VORPointGenerator.Data.Ship
             Brush evaBrush = new SolidBrush(evaColor);
 
             Color white = Color.White;
+            Color black = Color.Black;
 
             Pen graphicsPen = new Pen(textColor, 10);
 
@@ -231,6 +232,7 @@ namespace VORPointGenerator.Data.Ship
             int descFontMargin = 30;
 
             SolidBrush foregroundColor = new SolidBrush(white);
+            SolidBrush shadowColor = new SolidBrush(black);
 
             //draw the card
             cardGraphics.FillRectangle(backgroundColor, 0, 0, width, height);
@@ -676,8 +678,48 @@ namespace VORPointGenerator.Data.Ship
 
             cardGraphics.DrawRectangle(graphicsPen, cameoBox);
 
-            // Credit the artist
+            // Shadow for crediting the artist
             cameoPoint = cameoPoint + new Size(10, 1340);
+            PointF textPoint = cameoPoint;
+            cameoPoint = cameoPoint + new Size(1, 1);
+            if (cameo.Length > 0)
+            {
+                cardGraphics.DrawString("Artist: " + artist, textFont, shadowColor, cameoPoint);
+                cameoPoint = cameoPoint + new Size(0, textFontMargin);
+
+                cardGraphics.DrawString(artLink, textFont, shadowColor, cameoPoint);
+                cameoPoint = cameoPoint + new Size(0, textFontMargin);
+            }
+            cameoPoint = textPoint + new Size(-1, -1);
+            if (cameo.Length > 0)
+            {
+                cardGraphics.DrawString("Artist: " + artist, textFont, shadowColor, cameoPoint);
+                cameoPoint = cameoPoint + new Size(0, textFontMargin);
+
+                cardGraphics.DrawString(artLink, textFont, shadowColor, cameoPoint);
+                cameoPoint = cameoPoint + new Size(0, textFontMargin);
+            }
+            cameoPoint = textPoint + new Size(1, -1);
+            if (cameo.Length > 0)
+            {
+                cardGraphics.DrawString("Artist: " + artist, textFont, shadowColor, cameoPoint);
+                cameoPoint = cameoPoint + new Size(0, textFontMargin);
+
+                cardGraphics.DrawString(artLink, textFont, shadowColor, cameoPoint);
+                cameoPoint = cameoPoint + new Size(0, textFontMargin);
+            }
+            cameoPoint = textPoint + new Size(-1, 1);
+            if (cameo.Length > 0)
+            {
+                cardGraphics.DrawString("Artist: " + artist, textFont, shadowColor, cameoPoint);
+                cameoPoint = cameoPoint + new Size(0, textFontMargin);
+
+                cardGraphics.DrawString(artLink, textFont, shadowColor, cameoPoint);
+                cameoPoint = cameoPoint + new Size(0, textFontMargin);
+            }
+
+            // Credit the artist
+            cameoPoint = textPoint;
             if (cameo.Length > 0)
             {
                 cardGraphics.DrawString("Artist: " + artist, textFont, foregroundColor, cameoPoint);

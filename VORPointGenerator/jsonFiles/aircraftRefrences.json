@@ -26,7 +26,7 @@
           "rocketName": "HVAR",
           "rocketNumber": 8,
           "rocketVolleySize": 2,
-          "rocketMaxRange": 1500, // check this
+          "rocketMaxRange": 1500, // CITATION NEEDED
           "rocketWarheadSize": 8
         }
       ],

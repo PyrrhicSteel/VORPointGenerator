@@ -33,7 +33,7 @@
           "radarFuses": true,
           "digitalComputer": true,
           "poorShellQuality": true,
-          "CWISTracking": true,
+          "CWISTracking": true
         }
       ],
       "torpedoes": [
@@ -47,7 +47,7 @@
       "missiles": [
         {
           "MissileReferenceID": 0,
-          "turretCount": 1, 
+          "turretCount": 1,
           "MissileCount": 1,
           "LaunchMethod": "SINGLERAIL",
           "dataLink": true
@@ -64,8 +64,8 @@
       ],
       "abilityWeight": 1.2 // A modifier used for balance and to account for abilities
     },
-  
-  
+
+
     // ABYSSALS
     // ABYSSAL AIRCRAFT CARRIERS
     {
@@ -262,7 +262,7 @@
       "specialAbilities": [
         {
           "name": "Supercarrier"
-        },
+        }
       ],
       "abilityWeight": 1.1
     },
@@ -1238,7 +1238,6 @@
       ]
     },
     // TODO: Ru-class Conte di Cavour
-    // TODO: Ru-class Espana
     {
       "name": "Ru-Class Battleship (Gangut-Class)",
       "carrier": false,
@@ -1436,9 +1435,55 @@
         }
       ]
     },
-    // TODO: Ru-class Nagato
     {
-      "name": "Ru-Class Battleship (Yamato)",
+      "name": "Ru-Class Battleship (Nagato-class)",
+      "carrier": false,
+      "speed": 25,
+      "displacement": 38510,
+      "horsepower": 80000,
+      "beltThickness": 290,
+      "length": 224,
+      "aircraftCount": 3,
+      "shipFaction": "ABYSSAL",
+      "hullCode": "BB",
+      "cameo": "ru.jpg",
+      "artist": "和屋",
+      "artLink": "pixiv.net/en/artworks/45947847",
+      "batteries": [
+        {
+          "GunReferenceID": 55,
+          "turretCount": 4,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "rangefinder": true,
+          "radarRangeFinder": true
+        },
+        {
+          "GunReferenceID": 50,
+          "turretCount": 18,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true,
+          "opticalDirector": true
+        },
+        {
+          "GunReferenceID": 8,
+          "turretCount": 4,
+          "gunsPerTurret": 2,
+          "localOpticalDirector": true,
+          "opticalDirector": true,
+          "airburstFuses": true
+        },
+        {
+          "GunReferenceID": 9,
+          "turretCount": 98,
+          "gunsPerTurret": 1,
+          "localOpticalDirector": true
+        }
+      ]
+    },
+    {
+      "name": "Ru-Class Battleship (Yamato-class)",
       "carrier": false,
       "speed": 27,
       "displacement": 69988,
@@ -2016,8 +2061,8 @@
           "turretCount": 8,
           "gunsPerTurret": 1,
           "localOpticalDirector": true
-        },
-      ],
+        }
+      ]
     },
     // TODO: Ne-class Baltimore
     // TODO: Ne-class Commandant Teste
@@ -2136,7 +2181,7 @@
           "gunsPerTurret": 1,
           "localOpticalDirector": true,
           "opticalDirector": true,
-          "rangefinder": true,
+          "rangefinder": true
         },
         {
           "GunReferenceID": 78,
@@ -2227,7 +2272,7 @@
           "gunsPerTurret": 3,
           "localOpticalDirector": true,
           "opticalDirector": true,
-          "rangefinder": true,
+          "rangefinder": true
         },
         {
           "GunReferenceID": 54,
@@ -2668,7 +2713,7 @@
       "speed": 36,
       "displacement": 7890,
       "horsepower": 113500,
-      "beltThickness": 66, 
+      "beltThickness": 66,
       "length": 191,
       "aircraftCount": 2,
       "shipFaction": "ABYSSAL",
@@ -2719,7 +2764,7 @@
       "speed": 35,
       "displacement": 7600,
       "horsepower": 84000,
-      "beltThickness": 84, 
+      "beltThickness": 84,
       "length": 179,
       "aircraftCount": 4,
       "shipFaction": "ABYSSAL",
@@ -2764,7 +2809,7 @@
       "speed": 37,
       "displacement": 6467,
       "horsepower": 95000,
-      "beltThickness": 91, 
+      "beltThickness": 91,
       "length": 169,
       "aircraftCount": 4,
       "shipFaction": "ABYSSAL",
@@ -2893,7 +2938,7 @@
           "GunReferenceID": 12,
           "turretCount": 2,
           "gunsPerTurret": 4,
-          "localOpticalDirector": true,
+          "localOpticalDirector": true
         },
         {
           "GunReferenceID": 71,
@@ -3788,7 +3833,7 @@
       ],
       "abilityWeight": 1.05
     },
-    
+
 
     {
       "name": "Ha-Class Destroyer (Fubuki)",
@@ -4124,7 +4169,7 @@
           "localOpticalDirector": true
         }
       ],
-      "abilityWeight": 1.1  // Fake tax
+      "abilityWeight": 1.1 // Fake tax
     },
     // TODO: Re-class A-150 BBV (jp)
     {
@@ -4412,9 +4457,9 @@
         }
       ],
       "abilityWeight": 1.1 // Fake tax
-    },
+    }
     // TODO: Ru-class A-150 (jpn)
     // TODO: Ru-class Sovetsky Soyuz (ussr)
-    
+
   ]
 }
